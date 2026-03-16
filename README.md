@@ -108,6 +108,7 @@ Professional traders can manage multiple MetaTrader accounts simultaneously usin
 https://www.metaconnector.combiz.org/blogs
 
 Who Should Use MetaConnector?
+
 MetaConnector is ideal for:
 
 Forex traders using TradingView strategies
@@ -121,6 +122,7 @@ Signal providers who want to automate trade execution
 Traders looking for reliable forex automation software
 
 MetaConnector vs Manual Trading
+
 Traders need to watch market charts during manual trading because they must perform trades by themselves after receiving trading signals. The procedure results in both time delays and opportunities which can be missed.
 
 MetaConnector automates the complete process to execute trades whenever actual trading conditions become satisfied.
@@ -128,6 +130,7 @@ MetaConnector automates the complete process to execute trades whenever actual t
 The combination of TradingView automation with MetaConnector provides greater efficiency and reliability than manual trading methods.
 
 Conclusion
+
 MetaConnector enables traders to connect TradingView with MetaTrader (MT4 and MT5) through an easy connection process which lets them automate their trading strategies. 
 
 MetaConnector enables traders to enhance their trading operations through its ability to transform TradingView alerts into automatic trading systems. 
